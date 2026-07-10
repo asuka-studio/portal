@@ -1,12 +1,3 @@
-# Asuka Studio Portal
+# Asuka Studio Portal Ver.2
 
-Personal AI Portal / PWA
-
-## Features
-
-- AI / Google / Creative tool links
-- Custom link add/delete
-- Search
-- Memo
-- Dark mode
-- PWA support
+お気に入り・編集・削除・上下移動・追加リンク保存・Mac用試作ファイル入り。
