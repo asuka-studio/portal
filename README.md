@@ -1,3 +1,3 @@
-# Asuka Studio Portal Ver.2
+# Asuka Studio Portal Ver.3
 
-お気に入り・編集・削除・上下移動・追加リンク保存・Mac用試作ファイル入り。
+お気に入り・編集・削除・順番変更・ルールブック表示に対応。

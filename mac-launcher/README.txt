@@ -1,1 +1,1 @@
-Mac専用版の試作です。Filmora起動用.commandを入れています。実行権限が必要な場合があります。
+Mac専用版の試作です。Filmora起動用.commandを入れています。
